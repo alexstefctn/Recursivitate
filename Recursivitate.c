@@ -16,7 +16,6 @@
 
     int main (){
 
-        //Factorial
         int n, meniu,f;
 
         printf("Meniu:\n1. Factorial\n2. Fibbonaci\nAlege: ");
